@@ -14,11 +14,11 @@
 
 - Languages
 
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=py,cpp,ts,js"/>
 
 - Frameworks & Libraries
 
-  <img src="https://skillicons.dev/icons?i=ros,pytorch,opencv,nodejs,nestjs,react,nextjs,docker"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ros,pytorch,opencv,huggingface,docker,nodejs,nestjs,firebase,react,nextjs&perline=5"/>
 
 <br/>
 
