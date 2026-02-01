@@ -18,7 +18,7 @@
 
 - Frameworks & Libraries
 
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ros,pytorch,opencv,huggingface,docker,nodejs,nestjs,firebase,react,nextjs&perline=5"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ros,opencv,langchain,huggingface,docker,bun,nestjs,firebase,react,nextjs&perline=5"/>
 
 <br/>
 
